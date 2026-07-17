@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    background-color: rgb(141, 141, 141);
+    color: rgb(255, 255, 255);
+}
+.game-field{
+    background-color: gray;
+    padding: 50px;
+}
+.comtainer{
+    max-width: 100px;
+    margin: 0 auto;
+}
+.field-contaner{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap:30px;
+  width: 600px;
+  height: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: rgba(179, 175, 175, 0.336);
+}
+.field-element{
+  padding: 15px;
+  width: 50px;
+  height: 50px;
+  background-color: black;
+  transition: 0,9s;
+}
+.field-element:hover{
+  background-color: rgb(65, 65, 65);
+  cursor: pointer;
+}
+.true{
+background-color: lawngreen;
+pointer-events: none;
+}
+.false{
+  background-color: rgb(255, 0, 0);
+  pointer-events: none;
+}
+.stoune{
+  background-color: yellow;
+  pointer-events: none;
+}
